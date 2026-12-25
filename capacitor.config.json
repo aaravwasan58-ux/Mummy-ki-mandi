@@ -1,0 +1,17 @@
+{
+  "appId": "com.mummykimandi.game",
+  "appName": "Mummy Ki Mandi",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#141926"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#141926"
+  }
+}

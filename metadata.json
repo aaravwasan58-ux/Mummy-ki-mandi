@@ -1,0 +1,6 @@
+{
+  "name": "Mummy Ki Mandi",
+  "description": "A lively 3D Indian street market game where Mummy explores the bustling bazaar, drives auto-rickshaws and cars, and bargains for groceries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
